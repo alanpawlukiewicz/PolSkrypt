@@ -117,7 +117,7 @@ a numeracja wersji zgodna z [Semantic Versioning](https://semver.org/lang/pl/).
 - Funkcje natywne: `zegar`, `wypisz`, `wprowadź`
 
 [Niewydane]: https://github.com/alanpawlukiewicz/PolSkrypt/tree/master
-[0.4.1]: https://github.com/alanpawlukiewicz/PolSkrypt/releases/tag/v1.0.0
+[1.0.0]: https://github.com/alanpawlukiewicz/PolSkrypt/releases/tag/v1.0.0
 [0.4.1]: https://github.com/alanpawlukiewicz/PolSkrypt/releases/tag/v0.4.1
 [0.4.0]: https://github.com/alanpawlukiewicz/PolSkrypt/releases/tag/v0.4.0
 [0.3.0]: https://github.com/alanpawlukiewicz/PolSkrypt/releases/tag/v0.3.0
