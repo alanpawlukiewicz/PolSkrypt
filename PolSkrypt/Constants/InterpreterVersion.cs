@@ -2,6 +2,6 @@
 {
     public static class InterpreterVersion
     {
-        public const string CurrentVersion = "1.0.0";
+        public const string CurrentVersion = "1.0.1";
     }
 }
